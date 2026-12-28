@@ -1,0 +1,14 @@
+[component]
+name = "SigmaOS-pivot_root"
+version = "0.1.0"
+description = "Change the root filesystem via pivot_root(2) with faithful getopt_long diagnostics (util-linux pivot_root port)"
+kind = "cli-tool"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-pivot_root"
+
+[contract]
+provides = ["pivot_root"]
+depends_on = []
+
+[maturity]
+status = "implemented"
