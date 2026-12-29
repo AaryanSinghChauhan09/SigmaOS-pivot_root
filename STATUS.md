@@ -1,4 +1,4 @@
-# STATUS — pivot_root
+# STATUS — SigmaOS-pivot_root
 
 SigmaOS component: pivot_root — change the root filesystem (util-linux port)
 

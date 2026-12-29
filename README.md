@@ -1,4 +1,4 @@
-# pivot_root
+# SigmaOS-pivot_root
 
 > SigmaOS component: pivot_root
 

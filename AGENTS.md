@@ -1,4 +1,4 @@
-# AGENTS.md — pivot_root
+# AGENTS.md — SigmaOS-pivot_root
 
 ## Build & Test
 
