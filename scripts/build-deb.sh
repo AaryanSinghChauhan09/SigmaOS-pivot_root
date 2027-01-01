@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: SigmaOS component: pivot_root — change the root filesystem (util-linux port)
- SigmaOS component: pivot_root — change the root filesystem (util-linux port)
+ SigmaOS component: SigmaOS component: pivot_root — change the root filesystem (util-linux port)
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
