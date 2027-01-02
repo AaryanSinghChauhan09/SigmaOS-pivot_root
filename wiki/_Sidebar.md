@@ -1,6 +1,7 @@
 ## SigmaOS-pivot_root
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-pivot_root — Development Plan
 - [pivot_root_Wiki](pivot_root_Wiki.md) — SigmaOS-pivot_root Component Wiki
 
 ## Fleet
