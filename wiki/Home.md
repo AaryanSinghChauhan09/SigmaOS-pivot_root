@@ -1,18 +1,40 @@
 # SigmaOS-pivot_root
 
-pivot_root(8)-compatible root filesystem pivot: permuting getopt_long replica with bad-usage operand counting, pivot_root(2) syscall wrapper, and util-linux error/usage text parity (util-linux pivot_root port)
+Change the root filesystem via pivot_root(2) with faithful getopt_long diagnostics (util-linux pivot_root port)
 
-## Overview
-
-`SigmaOS-pivot_root` — pivot_root(8)-compatible root filesystem pivot: permuting getopt_long replica with bad-usage operand counting, pivot_root(2) syscall wrapper, and util-linux error/usage text parity (util-linux pivot_root port). It follows the fleet-wide
-engineering principles: single responsibility, fail-fast errors, secure
-defaults, AAA-tested code, and SigmaOS identity only.
+**Status:** implemented · GPL-3.0-or-later
 
 ## Component Contract
 
-See `COMPONENT.toml` for the machine-readable contract (`provides`,
-`depends_on`, maturity). See `AGENTS.md` for agent/contributor rules.
+- **Provides:** `pivot_root`
+- **Depends on:** none declared
+
+## Overview
+
+> SigmaOS component: SigmaOS-pivot_root
+
+## Overview
+
+SigmaOS component: pivot_root — change the root filesystem (util-linux port)
+
+## Development
+
+See [SigmaOS Development Guide](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki/Development) for general development guidelines.
+
+```sh
+./tools-sigmaos.sh build
+./tools-sigmaos.sh test
+./tools-sigmaos.sh run --help
+```
+
+## License
+
+GPL-3.0-or-later — Free and Open Source Software.
+© SigmaOS Contributors
 
 ## See Also
 
-- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector and registry
+- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-pivot_root)
+- [README](../README.md) · [AGENTS](../AGENTS.md) · [COMPONENT.toml](../COMPONENT.toml)
+- [SigmaOS Fleet Registry](https://github.com/AaryanSinghChauhan09/SigmaOS)
+- [SigmaOS Documentation](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)

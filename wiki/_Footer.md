@@ -1,0 +1,1 @@
+**SigmaOS-pivot_root** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-pivot_root) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-pivot_root/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
